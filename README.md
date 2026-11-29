@@ -82,8 +82,29 @@ C:\xampp\htdocs\photoslideshow\visitor_photo_slideshow
 2. Create a database named:
 
 ```text
-photoslideshow_db
+### 3. Create the database
+
+1. Open `http://localhost/phpmyadmin`.
+2. Select the **Import** tab.
+3. Choose the project's `database.sql` file.
+4. Click **Import** or **Go**.
+
+The SQL file automatically creates and selects a database named `visitor_slideshow` and creates the required tables.
+
+### 4. Configure the database connection
+
+Open `config.php` and make sure the database name matches:
+
+```php
+define('DB_HOST', '127.0.0.1');
+define('DB_NAME', 'visitor_slideshow');
+define('DB_USER', 'root');
+define('DB_PASS', '');
 ```
+
+Change the credentials if your local MySQL configuration is different.
+
+Keep `config.php` private and do not upload it to GitHub.```
 
 3. Select the database.
 4. Click **Import**.
