@@ -1,0 +1,16 @@
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+config.php
+
+# Uploaded visitor photos and runtime files
+/uploads/*
+!/uploads/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
